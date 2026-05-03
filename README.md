@@ -94,14 +94,13 @@ My academic background is complemented by hands-on experience in machine learnin
 
 ---
 
-### 🧱 Software Engineering & Systems
+### 🧱 Object-Oriented Programming
 
 - 🏥 **Clinic Management System**
   JavaFX desktop application for managing clinic operations — appointment scheduling, patient records, and search functionality.
   `Java` `JavaFX`
 
-- 💡 **7-Segment Decoder**
-  Hardware decoder design with an online simulation to visualize and verify circuit logic.
+
 
 ---
 
@@ -115,8 +114,7 @@ My academic background is complemented by hands-on experience in machine learnin
 | **Mobile** | Flutter |
 | **DevOps** | Docker · Nginx |
 | **Game Dev** | Unity · Blender |
-| **Generative AI** | ComfyUI · Whisk · DreamFace · Lip-Sync tools |
-| **Other** | Arduino · Power BI · JavaFX · Socket.io |
+| **Generative AI** | ComfyUI · Whisk · DreamFace · Lip-Sync tools . Other Gen AI tools |
 
 ---
 
