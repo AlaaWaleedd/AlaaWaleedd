@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/GitHub-AlaaWaleedd-181717?style=flat-square&logo=github&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/alaa-waleed-761858283/?locale=en)">
+  <a href="https://www.linkedin.com/in/alaa-waleed-761858283/?locale=en">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
   &nbsp;
