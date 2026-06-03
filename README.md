@@ -7,7 +7,7 @@
 <p>
   <a href="mailto:alaawaleedd25@gmail.com"><img src="https://img.shields.io/badge/Gmail-alaawaleedd25%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
   &nbsp;
-  <a href="https://github.com/AlaaWaleedd"><img src="https://img.shields.io/badge/GitHub-AlaaWaleedd-181717?style=flat-square&logo=github&logoColor=white"/></a>
+  <a href="https://github.com/AlaaWaleedd"><img src="https://img.shields.io/badge/GitHub-AlaaWaleedd-181717?style=flat-square&logo=linkedin&logoColor=white"/></a>
   &nbsp;
   <img src="https://img.shields.io/badge/Location-Cairo%2C%20Egypt-7F77DD?style=flat-square"/>
 </p>
